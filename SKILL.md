@@ -39,6 +39,8 @@ Create a day-by-day draft with bounded time blocks, transport buffers, meals, ch
 
 After the route is coherent, identify unfilled meal windows and proactively offer a compact restaurant shortlist near the previous stop, next stop or transfer corridor. Follow [the routing and restaurant research standard](references/routing-and-food-research.md); do not recommend a restaurant from memory or a single rating alone.
 
+For food-first recommendations, distinguish evidence about the cooking and value from praise for spectacle, photo opportunities or visitor-friendly service. When a traveller wants to avoid tourist-oriented restaurants, apply the [tourist-experience screen](references/routing-and-food-research.md#screen-tourist-experience-vs-food-quality) before recommending; never infer poor quality, fake reviews or a tourist trap solely from the neighbourhood, multilingual service or a gap between platform scores.
+
 Once the readiness gate is met, ask for confirmation only when an unresolved choice would materially change the route. Otherwise make sensible, visible assumptions and continue from itinerary into website creation; do not stop at a plan or a mockup.
 
 ## Build the command center

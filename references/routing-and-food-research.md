@@ -33,6 +33,17 @@ A recommendation must pass all of these checks:
 
 Present why each candidate is credible, the cuisine, approximate price, booking need and source links. If evidence conflicts or is too thin, label it uncertain or omit it. Never invent a rating, booking window, opening hour or restaurant attribute.
 
+## Screen tourist experience vs food quality
+
+Use this screen for food-first recommendations, and more strictly when the traveller asks to avoid tourist-oriented restaurants. It works in any destination: use Google Maps and the destination's credible local dining platform when available (Tabelog in Japan), plus the restaurant's own menu and recent ordinary-diner reviews.
+
+1. Verify that ratings, review counts, menu and operating history refer to the **same branch**. Record when each was checked. If a platform is unavailable, say so; do not fill the gap from a stale aggregator.
+2. Read a small, varied sample of recent detailed reviews, including ordinary and lower-rated visits. Separate evidence about the actual dishes, ingredients, execution, portions and value from comments about décor, staff performance, photos or novelty. Check whether criticism about food or price recurs rather than relying on one complaint. On Tabelog, treat reviews tagged as tastings, pre-opening or other non-ordinary use separately from regular customer visits.
+3. Inspect the current menu and the venue's own positioning, then compare two or three nearby peers of the same cuisine and price range. Tourism-centred marketing, staging or multilingual service is **not** disqualifying by itself. Flag a possible experience-first fit only when several independent signals converge—for example, promotion and most review detail focus on spectacle while food-specific evidence is thin, or ordinary diners repeatedly question value relative to peers.
+4. Use the combined evidence to label the candidate **food-first fit**, **experience-first / only if desired**, or **insufficient evidence**. Exclude the latter two from a food-first shortlist unless the traveller explicitly wants that experience; offer stronger alternatives. State the reason briefly with links, the two platforms' scores **and review counts**, and the check date. Do not accuse a business of manipulated reviews without direct evidence.
+
+Do not subtract or compare Google and local-platform scores as if they share a scale. Google displays an average of published ratings; Tabelog uses a weighted calculation and says its sub-3.5 group includes many new and little-known restaurants. A large gap or sparse local-platform reviews triggers closer reading, not an automatic rejection; a rigid Tabelog 3.5 cutoff would discard many viable places. See [Google's score explanation](https://support.google.com/business/answer/4801187), [Google's review policy](https://support.google.com/contributionpolicy/answer/7400114), [Tabelog's scoring explanation](https://tabelog.com/help/score/) and [Tabelog's review guidance](https://tabelog.com/help/review_guide/).
+
 ## Preferred sources by claim
 
 - Official restaurant / operator: hours, closure, menu, access and booking rules.
